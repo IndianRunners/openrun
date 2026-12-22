@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/IndianRunners/openrun/schema/run.json",
+  "title": "Run",
+  "description": "One run: the smallest record a run log needs. A GPX file can sit behind it; the numbers stay readable without one.",
+  "type": "object",
+  "required": ["date", "distance_km", "duration_s"],
+  "properties": {
+    "date": {"type": "string", "format": "date"},
+    "start_time": {"type": "string", "description": "Local start time, HH:MM or a full ISO timestamp."},
+    "distance_km": {"type": "number", "exclusiveMinimum": 0},
+    "duration_s": {"type": "number", "exclusiveMinimum": 0, "description": "Elapsed seconds."},
+    "moving_s": {"type": "number", "exclusiveMinimum": 0},
+    "elevation_gain_m": {"type": "number", "minimum": 0},
+    "run_type": {
+      "type": "string",
+      "enum": ["easy", "long", "tempo", "interval", "race", "recovery", "other"]
+    },
+    "route_name": {"type": "string"},
+    "route_gpx": {"type": "string", "description": "Path or URL to the track."},
+    "shoe": {"type": "string"},
+    "notes": {"type": "string"},
+    "source": {"type": "string", "enum": ["watch", "phone", "manual", "import"]},
+    "privacy": {
+      "type": "object",
+      "description": "Route privacy. hide_start_m trims the first and last metres of a shared track.",
+      "properties": {"hide_start_m": {"type": "integer", "minimum": 0}},
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

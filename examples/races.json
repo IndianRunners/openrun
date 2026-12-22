@@ -1,0 +1,52 @@
+{
+  "note": "Example calendar for the tools and tests. These are made-up entries, not a real race list. The real calendars live in RunCal and MarathonIndia.",
+  "races": [
+    {
+      "id": "pune-riverside-10k",
+      "name": "Pune Riverside 10K",
+      "date": "2027-01-17",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "distances": [5, 10],
+      "url": "https://example.com/pune-riverside-10k",
+      "registration_closes": "2027-01-05",
+      "organiser": "Example Running Club",
+      "source": "example",
+      "notes": "Sample entry. Not a real race."
+    },
+    {
+      "id": "deccan-half-marathon",
+      "name": "Deccan Half Marathon",
+      "date": "2027-02-07",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "distances": [10, 21.0975],
+      "url": "https://example.com/deccan-half",
+      "registration_closes": "2027-01-25",
+      "source": "example",
+      "notes": "Sample entry. Not a real race."
+    },
+    {
+      "id": "western-ghats-trail-25k",
+      "name": "Western Ghats Trail 25K",
+      "date": "2027-03-14",
+      "city": "Lonavala",
+      "state": "Maharashtra",
+      "distances": [12, 25],
+      "url": "https://example.com/ghats-trail",
+      "source": "example",
+      "notes": "Sample entry. Not a real race."
+    },
+    {
+      "id": "city-marathon-sample",
+      "name": "City Marathon",
+      "date": "2026-11-29",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "distances": [10, 21.0975, 42.195],
+      "url": "https://example.com/city-marathon",
+      "source": "example",
+      "notes": "Sample entry, already run, so it drops out of an upcoming list."
+    }
+  ]
+}

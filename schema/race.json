@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/IndianRunners/openrun/schema/race.json",
+  "title": "Race",
+  "description": "One race in a calendar: what it is, when and where it is, how far, where to enter.",
+  "type": "object",
+  "required": ["id", "name", "date", "city", "state", "distances", "url"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "description": "Stable slug, unique in the calendar. Never reuse one for a different race."
+    },
+    "name": {"type": "string", "description": "The name the organiser uses."},
+    "date": {"type": "string", "format": "date", "description": "Race day, YYYY-MM-DD."},
+    "city": {"type": "string"},
+    "state": {"type": "string", "description": "State or union territory, as written in India."},
+    "distances": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "number", "exclusiveMinimum": 0},
+      "description": "Distances offered, in kilometres: 5, 10, 21.0975, 42.195."
+    },
+    "url": {"type": "string", "pattern": "^https?://", "description": "The organiser's own page for this race."},
+    "registration_closes": {"type": "string", "format": "date"},
+    "organiser": {"type": "string"},
+    "source": {"type": "string", "description": "Where this record was read from."},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": true
+}

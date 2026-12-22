@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/IndianRunners/openrun/schema/result.json",
+  "title": "Result",
+  "description": "One row of a race result, as openrun writes it after ranking a CSV.",
+  "type": "object",
+  "required": ["bib", "name", "status"],
+  "properties": {
+    "overall": {"type": ["integer", "null"], "minimum": 1},
+    "gender_rank": {"type": ["integer", "null"], "minimum": 1},
+    "category_rank": {"type": ["integer", "null"], "minimum": 1},
+    "bib": {"type": "string"},
+    "name": {"type": "string"},
+    "gender": {"type": "string"},
+    "category": {"type": "string"},
+    "chip_time": {"type": "string", "description": "Formatted finish time, empty when the runner did not finish."},
+    "status": {"type": "string", "enum": ["FINISHED", "DNF", "DNS", "DSQ"]}
+  },
+  "additionalProperties": true
+}
