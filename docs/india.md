@@ -21,7 +21,7 @@ Heat is the single biggest difference from training advice written in Europe.
 - **Run early.** Before 6am in summer, not after work.
 - **Drink before you are thirsty, but not compulsively.** Weigh yourself before and after a long run to learn your sweat rate. See [fuel.md](fuel.md).
 - **Salt.** You will lose a lot of it. Salt your food, and use electrolytes on long runs.
-- **Watch for the signs:** chills, confusion, a headache that gets worse, stopping sweating. That is heat illness. Stop, cool down, get help.
+- **Watch for the signs:** chills, confusion, staggering, a headache that gets worse. That is heat illness, and you can still be sweating. Stop, cool down, get help. Confusion or collapse is an emergency: see [heat stroke](encyclopedia.md#heat-stroke).
 
 ## Monsoon
 

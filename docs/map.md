@@ -5,7 +5,7 @@ the roads you run on, the shoes and the food and the recovery, and the data
 that falls out of all of it.
 
 This is the index. Nine areas, each with a short doc that says what matters
-and what to do first. Written for runners in India, free to read, no account.
+and what to do first, plus an encyclopedia to look things up in. Written for runners in India, free to read, no account.
 
 | Area | What it covers | Doc |
 | --- | --- | --- |
@@ -18,6 +18,7 @@ and what to do first. Written for runners in India, free to read, no account.
 | Recovery and injury | Sleep, soreness, the common injuries, when to stop | [recovery.md](recovery.md) |
 | Timing and data | Chips, splits, GPX, watches, your own records | [timing-and-data.md](timing-and-data.md) |
 | India | Heat, monsoon, air, roads, entries, cost | [india.md](india.md) |
+| Encyclopedia | Terms, physiology, history, records and a pace chart, A to Z | [encyclopedia.md](encyclopedia.md) |
 
 Two more docs that are about the project rather than the sport:
 
@@ -35,7 +36,7 @@ a rough guide, it says so.
 ## What this repo is not
 
 - It is not a plan generator, a coaching app or a run tracker. There is no app and no account.
-- It is not the encyclopedia. Terms, injury explainers and long-form articles live in [DaudIndia](https://github.com/IndianRunners/DaudIndia).
+- It is not a course or a magazine. The [encyclopedia](encyclopedia.md) keeps entries short; injury explainers and long-form articles live in [DaudIndia](https://github.com/IndianRunners/DaudIndia).
 - It is not the race calendar. Live dates live in [RunCal](https://github.com/IndianRunners/runcal) and [MarathonIndia](https://github.com/IndianRunners/marathonindia).
 
 It is the shared ground under those: the words, the numbers, and the small
